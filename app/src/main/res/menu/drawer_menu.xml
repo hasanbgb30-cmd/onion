@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile_side"
+            android:icon="@drawable/ic_person"
+            android:title="Profile" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_lock"
+            android:title="Settings" />
+        <item
+            android:id="@+id/nav_privacy"
+            android:icon="@drawable/ic_lock"
+            android:title="Privacy Policy" />
+        <item
+            android:id="@+id/nav_terms"
+            android:icon="@drawable/ic_lock"
+            android:title="Terms &amp; Conditions" />
+        <item
+            android:id="@+id/nav_about"
+            android:icon="@drawable/ic_person"
+            android:title="About Us" />
+        <item
+            android:id="@+id/nav_how_to_work"
+            android:icon="@drawable/ic_person"
+            android:title="How to Work" />
+    </group>
+</menu>

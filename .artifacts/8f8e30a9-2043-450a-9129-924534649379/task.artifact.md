@@ -1,0 +1,7 @@
+- [x] Backend: Add `generateUniqueReferCode` helper in `db_config.php`
+- [x] Backend: Update `register.php` with password hashing and unique refer code
+- [x] Backend: Update `google_auth.php` with unique refer code and `is_new_user` flag
+- [x] Android: Update `AuthResponse.java` model
+- [x] Android: Update `LoginActivity.java` to handle `is_new_user` and show welcome
+- [x] Android: Update `SignUpActivity.java` to handle `is_new_user`, remove old refer logic
+- [x] Android: Update `CompleteProfileActivity.java` to forward `show_welcome` flag

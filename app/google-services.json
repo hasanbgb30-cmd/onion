@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "800460387489",
+    "project_id": "tubetask-13ce9",
+    "storage_bucket": "tubetask-13ce9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800460387489:android:c826f47b1c2f6fb311ece0",
+        "android_client_info": {
+          "package_name": "com.shimuappstudio.tubetask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ivt4gqx7GPSzN_b4p_QRLY-TeaHsiG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

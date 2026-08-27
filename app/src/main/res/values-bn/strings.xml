@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">টিউব টাস্ক</string>
+    <string name="welcome_to">স্বাগতম</string>
+    <string name="tube_task_family">টিউব টাস্ক পরিবারে!</string>
+    <string name="congratulations">অভিনন্দন, %1$s!</string>
+    <string name="welcome_desc">আপনি সফলভাবে আমাদের কমিউনিটিতে যোগ দিয়েছেন। চলুন একসাথে কাজ করি এবং প্রিমিয়াম রিওয়ার্ড অর্জন করি।</string>
+    <string name="complete_tasks">টাস্ক সম্পন্ন করুন</string>
+    <string name="earn_rewards">রিওয়ার্ড অর্জন করুন</string>
+    <string name="grow_earnings">ইনকাম বৃদ্ধি করুন</string>
+    <string name="get_started">শুরু করুন</string>
+    <string name="see_balance">ব্যালেন্স দেখুন</string>
+    <string name="welcome_back">ফিরে আসায় স্বাগতম!</string>
+    <string name="home">হোম</string>
+    <string name="tasks">টাস্ক</string>
+    <string name="withdraw">উইথড্র</string>
+    <string name="profile">প্রোফাইল</string>
+    <string name="no_tasks_available">কোন টাস্ক উপলব্ধ নেই</string>
+    <string name="complete_more_tasks">আরও টাস্ক সম্পন্ন করুন,</string>
+    <string name="earn_more_rewards">আরও রিওয়ার্ড অর্জন করুন!</string>
+    <string name="click_to_upload">আপলোড করতে এখানে ক্লিক করুন</string>
+    <string name="max_size">সর্বোচ্চ সাইজ: ২ মেগাবাইট</string>
+    <string name="permissions_needed">অনুমতি প্রয়োজন</string>
+    <string name="permission_desc">আপনাকে সেরা অভিজ্ঞতা দেওয়ার জন্য টিউব টাস্কের কিছু অনুমতি প্রয়োজন। নটিফিকেশন আপনাকে টাস্ক এপ্রুভালের আপডেট পেতে সাহায্য করবে এবং স্টোরেজ পারমিশন স্ক্রিনশট আপলোড করার জন্য প্রয়োজন।</string>
+    <string name="allow_access">অনুমতি দিন</string>
+    <string name="maybe_later">পরে করব</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#121212</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Premium Professional Palette -->
+    <color name="premium_red">#E50914</color>
+    <color name="premium_red_dark">#B20710</color>
+    <color name="premium_bg">#FDFDFD</color>
+    <color name="premium_surface">#FFFFFF</color>
+
+    <color name="text_main">#1A1A1B</color>
+    <color name="text_sub">#737373</color>
+    <color name="input_border">#EAEAEA</color>
+    <color name="input_focus">#E50914</color>
+    <color name="colorPrimary">#E50914</color>
+    <color name="input_bg">#F5F5F5</color>
+
+    <color name="gradient_start">#FF1E1E</color>
+    <color name="gradient_end">#B9090B</color>
+    <color name="bg_gradient_start">#FF1E1E</color>
+    <color name="bg_gradient_end">#B9090B</color>
+
+    <!-- Compatibility Colors for Layouts -->
+    <color name="yt_red">#E50914</color>
+    <color name="text_primary">#1A1A1B</color>
+    <color name="text_secondary">#737373</color>
+    <color name="card_green">#27AE60</color>
+    <color name="card_blue">#2980B9</color>
+    <color name="card_purple">#8E44AD</color>
+    <color name="card_orange">#F39C12</color>
+    <color name="error">#C0392B</color>
+    <color name="gold">#F1C40F</color>
+    <color name="background">#FDFDFD</color>
+    <color name="text_color">#1A1A1B</color>
+    <color name="text_hint">#737373</color>
+    <color name="success_green">#27AE60</color>
+
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tube Task</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="tube_task_family">Tube Task Family!</string>
+    <string name="congratulations">Congratulations, %1$s!</string>
+    <string name="welcome_desc">You\'ve successfully joined our community. Let\'s complete amazing tasks and earn premium rewards together.</string>
+    <string name="complete_tasks">Complete\nTasks</string>
+    <string name="earn_rewards">Earn Premium\nRewards</string>
+    <string name="grow_earnings">Grow Your\nEarnings</string>
+    <string name="get_started">Get Started</string>
+    <string name="see_balance">See Balance</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="home">Home</string>
+    <string name="tasks">Tasks</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="profile">Profile</string>
+    <string name="no_tasks_available">No tasks available</string>
+    <string name="complete_more_tasks">Complete More Tasks,</string>
+    <string name="earn_more_rewards">Earn More Rewards!</string>
+    <string name="click_to_upload">Click here to upload</string>
+    <string name="max_size">Maximum size: 2MB</string>
+    <string name="permissions_needed">Permissions Needed</string>
+    <string name="permission_desc">To provide you with the best experience, Tube Task needs some permissions. Notifications help you stay updated on task approvals, and storage access is required to upload screenshots of completed tasks.</string>
+    <string name="allow_access">Allow Access</string>
+    <string name="maybe_later">Maybe Later</string>
+</resources>
